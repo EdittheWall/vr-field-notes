@@ -1,0 +1,43 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for asking. The more of this you fill in, the easier it is for someone to help. Skip anything you don't know yet: no question is too basic.
+  - type: input
+    id: game
+    attributes:
+      label: Game
+      description: The game you are modding, and its engine if you know it.
+      placeholder: "e.g. Amnesia: The Bunker (HPL engine)"
+  - type: dropdown
+    id: graphics
+    attributes:
+      label: Graphics API
+      options:
+        - Direct3D 11
+        - Direct3D 12
+        - OpenGL
+        - Vulkan
+        - Not sure yet
+  - type: input
+    id: headset
+    attributes:
+      label: Headset and runtime
+      placeholder: "e.g. Quest 3 through SteamVR, Rift on the Oculus runtime"
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter of the guide (if any)
+      placeholder: "e.g. 03. The picture in the headset"
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What are you trying to do, and what happens instead?
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you have tried
+      description: Logs and short code snippets help; put them in code blocks.

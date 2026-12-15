@@ -1,0 +1,31 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Corrections, additions and techniques that worked for you all make this guide better. Thank you.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - A correction to the guide
+        - Something the guide should cover
+        - A technique that worked for me
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Chapter and section (if any)
+      placeholder: "e.g. 08. Comfort, The blink"
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: For a fact about a specification, a runtime, a tool or a study, a link helps check it.

@@ -1,0 +1,28 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Show your VR mod, finished or not. Early prototypes are welcome too.
+  - type: input
+    id: game
+    attributes:
+      label: Game
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What your mod does
+      description: A short description, and pictures or a video if you have them.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Repository, video or download page, if there is one.
+  - type: textarea
+    id: learned
+    attributes:
+      label: Something you learned that others could use
+      description: Optional. A trick, a trap, a tool.
